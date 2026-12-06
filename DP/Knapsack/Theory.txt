@@ -1,0 +1,3 @@
+Knapsack : this is basically like sack of bag and we have to 
+fit the item inisde the bag, conatiner, here the sack is metaphore could be a bag, could be a truck, could be aeroplane 
+we have to fit the limited items into the bag 
