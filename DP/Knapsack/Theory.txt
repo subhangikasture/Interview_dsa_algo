@@ -1,3 +1,18 @@
-Knapsack : this is basically like sack of bag and we have to 
+1. Knapsack : this is basically like sack of bag and we have to 
 fit the item inisde the bag, conatiner, here the sack is metaphore could be a bag, could be a truck, could be aeroplane 
 we have to fit the limited items into the bag 
+
+2. Take or skip 
+
+3. Types of Knapsack 
+    a. 0/1 Knapsack 
+    b. Fractional Knapsack
+    c. 
+
+4. Examples :
+    a. Finding the least wasteful way to cut raw materials 
+    b. Choosing which lugguage to load into a truck/airline/ship to maximise profit while staying within weight/capacity limits
+    c. Assigning computing tasks to servers where each task consumes resources(CPU, MEMORY) and give some benifits 
+
+5. Fractional Knapsack : You can take fraction of the total to maximise the profit 
+its a greedy approach 
