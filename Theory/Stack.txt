@@ -1,0 +1,8 @@
+
+Operation	    Python Code	        Time Complexity	      What it does
+Create	        stack = []	        O(1)	              Initializes an empty stack
+Push	        stack.append(x)	    O(1)	              Adds x to the top of the stack
+Pop	            stack.pop()	        O(1)	              Removes and returns the top item
+Peek / Top	    stack[-1]	        O(1)	              Reads the top item without removing it
+Is Empty?	    if not stack:	    O(1)	              Checks if the stack has 0 items
+Size	        len(stack)	        O(1)	              Returns number of items in the stack
