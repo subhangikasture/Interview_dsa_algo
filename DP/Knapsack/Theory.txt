@@ -16,3 +16,14 @@ we have to fit the limited items into the bag
 
 5. Fractional Knapsack : You can take fraction of the total to maximise the profit 
 its a greedy approach 
+
+6. 0/1 fractional : here no fractional weight, either pick all or none
+    a. Top down 
+    b. Bottom up
+    c. Memoisation 
+    
+7. How do we decide on which parameter we do Memoisation?
+
+infinite :
+doubts (6 dec 2026)
+How long would it take for me to learn all the concepts, will it go forever or it has an end ?

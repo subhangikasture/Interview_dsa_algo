@@ -1,6 +1,6 @@
 """
 Company : Microsoft 
-
+gfg : https://www.geeksforgeeks.org/problems/fractional-knapsack-1587115620/1
 profit maximise 
 val = [100, 280, 120]
 wt = [10, 40, 20]
