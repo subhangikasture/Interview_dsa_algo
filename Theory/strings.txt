@@ -1,0 +1,3 @@
+1. size = len(s)
+2. s[i] == st[j]
+3. ord(s[i])- ord('a')
