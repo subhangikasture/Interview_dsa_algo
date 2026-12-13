@@ -1,0 +1,8 @@
+list = []
+tuple=(1, 2, 3)
+
+list is mutable in python, which means can be changed, altered, modifiable
+
+tuple is immutable in python, we cant modify the tuple
+
+strings are different than lists, str, list
