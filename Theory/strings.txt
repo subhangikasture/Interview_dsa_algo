@@ -1,3 +1,13 @@
 1. size = len(s)
 2. s[i] == st[j]
 3. ord(s[i])- ord('a')
+
+5. to save the string creation, we have to convert string to array or list in python 
+arr = list(s)
+
+I want to add a + 1 = b
+
+arr[i] = chr(ord(arr[i-1]) + int(arr[i]))
+
+to return it as a string return "".join(arr)
+apply the join on the arr list to empty string, which will return the result in string 
