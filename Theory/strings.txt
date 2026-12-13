@@ -11,3 +11,5 @@ arr[i] = chr(ord(arr[i-1]) + int(arr[i]))
 
 to return it as a string return "".join(arr)
 apply the join on the arr list to empty string, which will return the result in string 
+
+6. ch.isdigit() is a method to chcek if its a integer digit
